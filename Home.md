@@ -1,4 +1,4 @@
-
+![NG](https://www.dropbox.com/s/29vvipfwvhdy0ss/NovaGenesis%20Oficial%20Novo.jpeg?dl=0)
 
 Welcome to the novagenesis wiki!
 
