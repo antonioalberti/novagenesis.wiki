@@ -15,3 +15,7 @@ The figure bellow shows an initial idea that led to NG model. In the bottom laye
 [[Images/Analogy.png]]
 
 Observe that services and applications are pushed to address requirements not only from people (and IA), but also from physical world (e.g. sustainability, energy fingerprint, etc). Therefore, evolution of protocols and services is granted by refinement of dynamic contracts. In other words, only protocols and services that best fit on these drawbacks will prevail. This generates an spiral of self-improvement. In contrast to current Internet, where protocols remain the same for decades.
+
+When designing NG, we tried to converge as much as subjects as envisioned in previous studies. The figure bellow illustrates what has been explored in this matter.
+
+[[Images/Convergence.png]]
