@@ -20,4 +20,4 @@ When designing NG, I tried to converge as much as subjects as envisioned in prev
 
 [[Images/Convergence.png]]
 
-NovaGenesis is a dream coming true, a life long project that want to inspire future generations towards an essential universal information infrastructure. Let's work together on it!!
+NovaGenesis is a dream coming true, a life long project that wants to inspire future generations towards an essential universal information infrastructure. Let's work together on it!!
